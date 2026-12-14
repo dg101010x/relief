@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
 // Phase 11: Responsive design and dark mode verification across all breakpoints
-const routes = ["/", "/timeline", "/scenario-lab", "/interventions", "/constitution", "/audit", "/providers"];
+const routes = ["/", "/dashboard", "/timeline", "/scenario-lab", "/interventions", "/constitution", "/audit", "/providers"];
 
 test.describe("Responsive layout — Mobile (390×844)", () => {
   test.beforeEach(async ({ page }) => {

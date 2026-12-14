@@ -36,7 +36,7 @@ export function CommandPalette() {
 
   const items: PaletteItem[] = useMemo(
     () => [
-      { id: "nav-command-center", label: "Go to Command Center", group: "Navigate", icon: LayoutGrid, run: () => router.push("/") },
+      { id: "nav-command-center", label: "Go to Command Center", group: "Navigate", icon: LayoutGrid, run: () => router.push("/dashboard") },
       { id: "nav-timeline", label: "Go to Timeline", group: "Navigate", icon: Activity, run: () => router.push("/timeline") },
       { id: "nav-scenario-lab", label: "Go to Scenario Lab", group: "Navigate", icon: FlaskConical, run: () => router.push("/scenario-lab") },
       { id: "nav-interventions", label: "Go to Interventions", group: "Navigate", icon: ClipboardList, run: () => router.push("/interventions") },

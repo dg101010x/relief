@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Providers } from "./app-providers";
 
 // Assigned to the same --font-geist-sans slot design_system/tokens.css
 // already reads as --font-sans's first choice (Section 16: "a clean
@@ -35,7 +34,8 @@ export default function RootLayout({
       className={`${interSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Providers>{children}</Providers>
+        {/* Data providers live in (app)/layout.tsx so the landing page renders without them. */}
+        {children}
       </body>
     </html>
   );

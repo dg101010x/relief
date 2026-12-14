@@ -15,7 +15,7 @@ import {
 import { cn } from "@relief/design-system";
 
 const links = [
-  { href: "/", label: "Command Center", icon: LayoutGrid },
+  { href: "/dashboard", label: "Command Center", icon: LayoutGrid },
   { href: "/timeline", label: "Timeline", icon: Activity },
   { href: "/scenario-lab", label: "Scenario Lab", icon: FlaskConical },
   { href: "/interventions", label: "Interventions", icon: ClipboardList },
@@ -35,7 +35,7 @@ export function NavRail({ onNavigate }: { onNavigate?: () => void }) {
         Relief
       </Link>
       {links.map((link) => {
-        const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
+        const active = pathname.startsWith(link.href);
         const Icon = link.icon;
         return (
           <Link
